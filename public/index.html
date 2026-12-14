@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ShopNest – Shop everything you love</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a href="#/" class="logo">Shop<span>Nest</span></a>
+    <form id="searchForm" class="search" role="search">
+      <select id="searchCategory" aria-label="Category"></select>
+      <input id="searchInput" type="search" placeholder="Search products, categories…" aria-label="Search" />
+      <button type="submit" aria-label="Search">🔍</button>
+    </form>
+    <nav class="nav">
+      <a href="#" id="accountLink" class="nav-link"></a>
+      <a href="#/orders" class="nav-link">Orders</a>
+      <a href="#/cart" class="nav-link cart-link">🛒 Cart <span id="cartCount" class="badge">0</span></a>
+    </nav>
+  </header>
+
+  <main id="app" aria-live="polite"></main>
+
+  <footer class="footer">
+    <p>ShopNest is a demo store built with HTML, CSS, JavaScript and Node.js. No real payments are processed.</p>
+  </footer>
+
+  <!-- Auth modal -->
+  <div id="authModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+    <div class="modal-box">
+      <button class="modal-close" id="authClose" aria-label="Close">✕</button>
+      <h2 id="authTitle">Sign in</h2>
+      <form id="authForm" novalidate>
+        <label id="nameRow" class="hidden">Your name<input name="name" autocomplete="name" /></label>
+        <label>Email<input name="email" type="email" autocomplete="email" required /></label>
+        <label>Password<input name="password" type="password" autocomplete="current-password" required /></label>
+        <p id="authError" class="error" role="alert"></p>
+        <button class="btn btn-primary btn-block" type="submit" id="authSubmit">Sign in</button>
+      </form>
+      <p class="switch">
+        <span id="authSwitchText">New to ShopNest?</span>
+        <a href="#" id="authSwitch">Create an account</a>
+      </p>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
