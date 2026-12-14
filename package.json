@@ -1,0 +1,8 @@
+{
+  "name": "shopnest",
+  "version": "1.0.0",
+  "description": "E-commerce demo: HTML/CSS/JS frontend connected to a Node.js REST backend",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
